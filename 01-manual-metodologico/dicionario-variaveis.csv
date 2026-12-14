@@ -1,0 +1,26 @@
+codigo;dimensao;indicador;fonte_prevista;direcao;escala_original;escala_destino;observacoes
+D1.1;D1;Garantias contra remoção arbitrária de juízes;V-Dem;positiva;ordinal;0-10;Quanto maior a garantia, maior a nota
+D1.2;D1;Autonomia orçamentária do Judiciário;WJP;positiva;ordinal;0-10;Sem interferência arbitrária
+D1.3;D1;Capacidade de decidir contra o governo;V-Dem;positiva;ordinal;0-10;Decisões adversas cumpridas
+D1.4;D1;Regras de conduta judicial;CNJ/Comissão de Veneza;positiva;ordinal;0-10;Regras claras e aplicadas
+D1.5;D1;Transparência decisória;WJP;positiva;ordinal;0-10;Publicidade ampla
+D2.1;D2;Autonomia funcional de tribunais de contas;V-Dem/INTOSAI;positiva;ordinal;0-10;Autonomia jurídica efetiva
+D2.2;D2;Capacidade técnica e estabilidade;WJP;positiva;ordinal;0-10;Quadro qualificado
+D2.3;D2;Publicidade de auditorias;Open Budget Survey;positiva;ordinal;0-10;Resultados tempestivos
+D2.4;D2;Canal de denúncia e proteção;OCDE/TI;positiva;ordinal;0-10;Proteção contra retaliação
+D2.5;D2;Investigação de alto escalão não seletiva;V-Dem;positiva;ordinal;0-10;Critérios consistentes
+D3.1;D3;Ausência de censura prévia;Freedom House/V-Dem;positiva;ordinal;0-10;Proteção jurídica efetiva
+D3.2;D3;Pluralismo na propriedade de mídia;Media Pluralism Monitor;positiva;ordinal;0-10;Diversidade de vozes
+D3.3;D3;Segurança de jornalistas;CPJ/RSF;positiva;ordinal;0-10;Ausência de perseguição
+D3.4;D3;Acesso à informação pública;RTI Rating;positiva;ordinal;0-10;Regras robustas
+D3.5;D3;Independência editorial da mídia pública;EBU/Comissão de Veneza;positiva;ordinal;0-10;Autonomia protegida
+D4.1;D4;Imparcialidade da administração eleitoral;V-Dem/IDEA;positiva;ordinal;0-10;Administração profissional
+D4.2;D4;Equidade de acesso à mídia;V-Dem;positiva;ordinal;0-10;Regras equitativas
+D4.3;D4;Liberdade de organização partidária;V-Dem/Freedom House;positiva;ordinal;0-10;Liberdade efetiva
+D4.4;D4;Mecanismos de contestação eleitoral;IDEA;positiva;ordinal;0-10;Recursos acessíveis
+D4.5;D4;Respeito aos resultados eleitorais;V-Dem;positiva;ordinal;0-10;Alternância viável
+D5.1;D5;Liberdade de associação e reunião;V-Dem/Freedom House;positiva;ordinal;0-10;Liberdades protegidas
+D5.2;D5;Canais institucionais de participação;OCDE;positiva;ordinal;0-10;Canais acessíveis
+D5.3;D5;Proteção de ativistas;Front Line Defenders;positiva;ordinal;0-10;Proteção efetiva
+D5.4;D5;Autonomia da sociedade civil;CIVICUS;positiva;ordinal;0-10;Autonomia efetiva
+D5.5;D5;Orçamento participativo e iniciativas populares;IPEA/IDEA;positiva;ordinal;0-10;Instrumentos regulares
