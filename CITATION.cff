@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them using the metadata below."
+title: "Materiais Metodológicos do IPI e do SAPED — Obra 'A Tirania Constitucional'"
+authors:
+  - family-names: Meneses
+    given-names: Erigutemberg
+    orcid: "https://orcid.org/0009-0009-5108-0585"
+version: 1.0.0-preliminar
+date-released: 2026-12-15
+url: "https://github.com/erigutembergmeneses-jpg/tirania-constitucional-ipi-saped"
+doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - democratic-backsliding
+  - constitutional-erosion
+  - institutional-preservation
+  - rule-of-law
+  - early-warning-system
+  - brazil
+license: CC-BY-4.0
+repository-code: "https://github.com/erigutembergmeneses-jpg/tirania-constitucional-ipi-saped"
+abstract: >
+  Materiais metodológicos preliminares do Índice de Preservação Institucional (IPI)
+  e do Sistema de Alerta Precoce para Erosão Democrática (SAPED), vinculados à obra
+  "A Tirania Constitucional: Como a Legalidade Pode Enfraquecer a Democracia" (2026),
+  de Erigutemberg Meneses. Inclui matrizes de codificação, scripts de cálculo em
+  Python e R, protocolo Delphi, formulários e arquitetura de API.
