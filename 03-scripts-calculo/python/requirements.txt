@@ -1,0 +1,2 @@
+# Sem dependências externas — apenas biblioteca padrão Python 3.8+
+# O script calcular_ipi.py foi desenvolvido para rodar nativamente sem necessidade de instalar pacotes adicionais via pip.
