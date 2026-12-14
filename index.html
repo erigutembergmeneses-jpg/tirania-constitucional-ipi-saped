@@ -1,1 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tirania Constitucional — Materiais Metodológicos (IPI e SAPED)</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #24292e; max-width: 960px; margin: 0 auto; padding: 2rem; background-color: #f6f8fa; }
+        header { border-bottom: 2px solid #0366d6; padding-bottom: 1.5rem; margin-bottom: 2rem; }
+        h1 { color: #0366d6; margin-bottom: 0.5rem; font-size: 2rem; }
+        .subtitle { color: #586069; font-size: 1.15rem; margin-top: 0; }
+        .warning { background-color: #fffbdd; border-left: 4px solid #f9c513; padding: 1rem 1.5rem; margin: 1.5rem 0; border-radius: 6px; color: #24292e; }
+        .warning strong { color: #735c0f; }
+        h2 { color: #24292e; border-bottom: 1px solid #e1e4e8; padding-bottom: 0.5rem; margin-top: 2.5rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+        .card { background: #ffffff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.12); border: 1px solid #e1e4e8; transition: transform 0.2s, box-shadow 0.2s; }
+        .card:hover { transform: translateY(-3px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); border-color: #0366d6; }
+        .card h3 { margin-top: 0; color: #0366d6; font-size: 1.1rem; }
+        .card p { font-size: 0.95rem; color: #586069; margin-bottom: 1.2rem; }
+        .btn { display: inline-block; background-color: #0366d6; color: #ffffff; padding: 0.6rem 1.2rem; text-decoration: none; border-radius: 6px; font-size: 0.9rem; font-weight: 600; transition: background-color 0.2s; }
+        .btn:hover { background-color: #0256c7; text-decoration: none; }
+        footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid #e1e4e8; font-size: 0.9rem; color: #586069; text-align: center; }
+        a { color: #0366d6; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tirania Constitucional</h1>
+        <p class="subtitle">Materiais Metodológicos do IPI e do SAPED</p>
+        <p>Repositório de ciência aberta vinculado à obra <em>A Tirania Constitucional: Como a Legalidade Pode Enfraquecer a Democracia</em> (2026), de <strong>Erigutemberg Meneses</strong>.</p>
+    </header>
 
+    <div class="warning">
+        <strong>⚠️ Aviso de Estágio de Desenvolvimento:</strong> Os instrumentos aqui disponibilizados são <strong>propostas metodológicas em desenvolvimento</strong>. A consulta Delphi ainda não foi realizada, os indicadores não foram validados empiricamente, e nenhum cálculo foi produzido com dados reais auditáveis. Os pesos e faixas de interpretação são hipóteses de trabalho.
+    </div>
+
+    <h2>📁 Navegação pelos Materiais</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>01. Manual Metodológico</h3>
+            <p>Finalidade, fórmula do IPI, faixas de interpretação e regras transversais de codificação.</p>
+            <a href="01-manual-metodologico/" class="btn">Acessar Pasta</a>
+        </div>
+        <div class="card">
+            <h3>02. Matriz de Codificação</h3>
+            <p>Detalhamento dos 25 indicadores (D1 a D5) com fontes, âncoras de pontuação e pesos propostos.</p>
+            <a href="02-matriz-codificacao/" class="btn">Acessar Pasta</a>
+        </div>
+        <div class="card">
+            <h3>03. Scripts de Cálculo</h3>
+            <p>Implementações de referência em Python e R para o cálculo do IPI, com documentação.</p>
+            <a href="03-scripts-calculo/" class="btn">Acessar Pasta</a>
+        </div>
+        <div class="card">
+            <h3>04. Protocolo Delphi</h3>
+            <p>Roteiro da consulta a especialistas para validação qualitativa dos indicadores e pesos.</p>
+            <a href="04-protocolo-delphi/" class="btn">Acessar Pasta</a>
+        </div>
+        <div class="card">
+            <h3>05. Fichas e Formulários</h3>
+            <p>Modelos de ficha de avaliação institucional e formulário de registro de eventos do SAPED.</p>
+            <a href="05-fichas-e-formularios/" class="btn">Acessar Pasta</a>
+        </div>
+        <div class="card">
+            <h3>06. Arquitetura da API</h3>
+            <p>Especificação prospectiva (OpenAPI) para interoperabilidade e disponibilização pública de dados.</p>
+            <a href="06-arquitetura-api/" class="btn">Acessar Pasta</a>
+        </div>
+        <div class="card">
+            <h3>07. Documentação Complementar</h3>
+            <p>Notas técnicas, princípios FAIR, histórico de versões e diretrizes para colaboração acadêmica.</p>
+            <a href="07-documentacao-complementar/" class="btn">Acessar Pasta</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Licenciado sob <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>.</p>
+        <p>Autor: Erigutemberg Meneses | ORCID: <a href="https://orcid.org/0009-0009-5108-0585" target="_blank">0009-0009-5108-0585</a></p>
+        <p><a href="https://github.com/erigutembergmeneses-jpg/tirania-constitucional-ipi-saped" target="_blank">Ver código-fonte e histórico no GitHub</a></p>
+    </footer>
+</body>
+</html>
