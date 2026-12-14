@@ -1,0 +1,6 @@
+codigo;indicador;fontes_possiveis;ancora_0;ancora_10;peso_na_dimensao
+D3.1;Ausência de censura estatal prévia ou indireta indevida;Freedom House; V-Dem;Censura sistemática formal ou informal;Proteção jurídica acompanhada de prática efetiva;0.20
+D3.2;Pluralismo na propriedade e no acesso aos meios de comunicação;Media Pluralism Monitor; RSF;Concentração extrema com barreiras;Pluralismo efetivo e diversidade de vozes;0.20
+D3.3;Segurança de jornalistas e ausência de perseguição arbitrária;CPJ; RSF; V-Dem;Perseguição sistemática;Proteção efetiva e ausência de padrão de intimidação;0.20
+D3.4;Acesso à informação pública;RTI Rating; legislação nacional;Ausência de garantias ou obstrução sistemática;Regras robustas respostas tempestivas;0.20
+D3.5;Independência editorial dos meios públicos;EBU; Comissão de Veneza;Uso sistemático como propaganda governamental;Autonomia editorial protegida na prática;0.20
